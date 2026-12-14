@@ -11,3 +11,6 @@ https://www.youtube.com/watch?v=AhPWujejHCs
 
 
 https://www.youtube.com/watch?v=RSk5LgTYISM
+
+##  HTTP vs SSL vs TLS
+https://www.youtube.com/watch?v=HzjYchOrqwk
